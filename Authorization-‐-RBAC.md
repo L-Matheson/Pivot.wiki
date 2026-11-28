@@ -6,4 +6,4 @@ Role permissions are set using restricted JSONB permissions. For example, `{"aut
 
 ### Permissions Checks
 
-Every route in Pivot uses FastAPI's `dependencies` param to check a users permissions before running a route. For example, a dependency can be `    dependencies=[Depends(PermissionRequired("connections", "view"))]` which says a user must have permission to view connections before accessing the route. The route returns a 403 access denied error if they do not have permission. 
+Every route in Pivot uses FastAPI's `dependencies` param to check a users permissions before running a route. For example, a dependency can be `dependencies=[Depends(PermissionRequired("connections", "view"))]` which says a user must have permission to view connections before accessing the route. The route returns a 403 access denied error if they do not have permission. 
